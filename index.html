@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zestora | Taste That Feels Like Home</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="#home">Zest<span>ora</span></a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+      <nav id="mainNav">
+        <a href="login.html" class="login-nav">
+    Login
+</a>
+        <a href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#about">About</a>
+        <a href="#offers">Offers</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="cart-btn" id="cartBtn">🛒 <span id="cartCount">0</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">FRESH • FLAVORFUL • ZESTY</p>
+          <h1>Good food.<br><span>Good mood.</span></h1>
+          <p class="hero-text">Discover delicious comfort food, refreshing drinks and chef-inspired favorites made for every craving.</p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#menu">Explore Menu</a>
+            <a class="btn secondary" href="#about">Our Story</a>
+          </div>
+          <div class="mini-stats">
+            <div><strong>25+</strong><span>Food choices</span></div>
+            <div><strong>4.9★</strong><span>Customer rating</span></div>
+            <div><strong>30 min</strong><span>Avg. delivery</span></div>
+          </div>
+        </div>
+        <div class="hero-card">
+          <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1000&q=85" alt="Fresh colorful food bowl">
+          <div class="floating-card"><span>🔥</span><div><strong>Chef's Pick</strong><small>Zestora Signature Bowl</small></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="categories section">
+      <div class="container">
+        <div class="section-head">
+          <div><p class="eyebrow">WHAT ARE YOU CRAVING?</p><h2>Browse by category</h2></div>
+        </div>
+        <div class="category-grid">
+          <button class="category active" data-category="All">🍽️<span>All</span></button>
+          <button class="category" data-category="Main Course">🍛<span>Main Course</span></button>
+          <button class="category" data-category="Pizza">🍕<span>Pizza</span></button>
+          <button class="category" data-category="Burgers">🍔<span>Burgers</span></button>
+          <button class="category" data-category="Desserts">🍰<span>Desserts</span></button>
+          <button class="category" data-category="Drinks">🥤<span>Drinks</span></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu-section section" id="menu">
+      <div class="container">
+        <div class="section-head">
+          <div><p class="eyebrow">ZESTORA MENU</p><h2>Made for your cravings</h2></div>
+          <div class="menu-tools">
+            <input id="searchInput" type="search" placeholder="Search food...">
+            <select id="sortSelect">
+              <option value="default">Sort: Recommended</option>
+              <option value="low">Price: Low to High</option>
+              <option value="high">Price: High to Low</option>
+            </select>
+          </div>
+        </div>
+        <div id="foodGrid" class="food-grid"></div>
+        <p id="noResults" class="no-results hidden">No dishes found. Try another search.</p>
+      </div>
+    </section>
+
+    <section class="offer-banner" id="offers">
+      <div class="container offer-inner">
+        <div><p class="eyebrow">LIMITED-TIME OFFER</p><h2>Get 20% off your first order</h2><p>Use code <strong>ZEST20</strong> at checkout.</p></div>
+        <a class="btn light" href="#menu">Order Now →</a>
+      </div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="container about-grid">
+        <div class="about-image"><img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=1000&q=85" alt="Restaurant interior"></div>
+        <div>
+          <p class="eyebrow">OUR STORY</p>
+          <h2>A little zest in every bite.</h2>
+          <p class="muted">Zestora is a simple food experience built around one idea: food should be delicious, welcoming and easy to enjoy. We bring familiar favorites together with fresh ingredients and a playful twist.</p>
+          <div class="feature-list">
+            <div><span>✓</span><div><strong>Fresh ingredients</strong><p>Prepared with care and quality ingredients.</p></div></div>
+            <div><span>✓</span><div><strong>Made to order</strong><p>Your meal is prepared when you order it.</p></div></div>
+            <div><span>✓</span><div><strong>Big on flavor</strong><p>Comfort food with a Zestora signature.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="reviews section">
+      <div class="container">
+        <div class="section-head center"><div><p class="eyebrow">CUSTOMER LOVE</p><h2>What people say</h2></div></div>
+        <div class="review-grid">
+          <article><div class="stars">★★★★★</div><p>“The Zestora bowl was packed with flavor. Fresh, filling and genuinely delicious.”</p><strong>— Ananya</strong></article>
+          <article><div class="stars">★★★★★</div><p>“Loved the pizza and the whole ordering experience. Everything felt simple and smooth.”</p><strong>— Rahul</strong></article>
+          <article><div class="stars">★★★★★</div><p>“The dessert was my favorite! Zestora is definitely going on my repeat-order list.”</p><strong>— Meera</strong></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="container contact-grid">
+        <div><p class="eyebrow">GET IN TOUCH</p><h2>Let's talk food.</h2><p class="muted">Have a question, suggestion or feedback? Send us a message.</p></div>
+        <form id="contactForm" class="contact-form">
+          <input id="name" name="name" placeholder="Your name" required>
+          <input id="email" name="email" type="email" placeholder="Email address" required>
+          <textarea id="message" name="message" rows="4" placeholder="Your message" required></textarea>
+          <button class="btn primary" type="submit">Send Message</button>
+          <p id="formMessage" class="form-message"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <div id="cartPanel" class="cart-panel">
+    <div class="cart-header"><h3>Your Order</h3><button id="closeCart">×</button></div>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="cart-footer"><div><span>Total</span><strong id="cartTotal">₹0</strong></div><button id="checkoutBtn" class="btn primary full">Place Order</button></div>
+  </div>
+  <div id="overlay" class="overlay"></div>
+  <div id="toast" class="toast"></div>
+
+  <footer>
+    <div class="container footer-grid">
+      <div><a class="logo" href="#home">Zest<span>ora</span></a><p>Fresh flavors. Happy moments.</p></div>
+      <div><strong>Explore</strong><a href="#menu">Menu</a><a href="#offers">Offers</a><a href="#about">About</a></div>
+      <div><strong>Contact</strong><span>Hyderabad, India</span><span>hello@zestora.com</span></div>
+      <div><strong>Follow</strong><span>Instagram</span><span>YouTube</span></div>
+    </div>
+    <div class="copyright">© 2026 Zestora. Built as a frontend + Python backend learning project.</div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
